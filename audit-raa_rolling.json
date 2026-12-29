@@ -1,0 +1,230 @@
+{
+  "design": "Train pooled Primer-scope baseline through t-2; estimate phase \u00d7 innings offsets on IPL t-1 with fixed 1000-ball shrinkage; test IPL t.",
+  "years": [
+    {
+      "year": 2019,
+      "train_through": 2017,
+      "calibration_year": 2018,
+      "training_balls": 109646,
+      "calibration_balls": 13341,
+      "test_balls": 13845,
+      "test_matches": 59,
+      "base": {
+        "mean_actual": 1.3610689779703864,
+        "mean_expected": 1.364246129989624,
+        "bias_actual_minus_expected": -0.0031771604530042414,
+        "mse": 2.734846567177384,
+        "mae": 1.2309607078771636
+      },
+      "corrected": {
+        "mean_actual": 1.3610689779703864,
+        "mean_expected": 1.3999967746206798,
+        "bias_actual_minus_expected": -0.03892779665029342,
+        "mse": 2.7351316834790382,
+        "mae": 1.2470558320451117
+      },
+      "mse_gain": -0.00028511630165439783,
+      "mse_gain_match_bootstrap_95pct": [
+        -0.0028486115324123595,
+        0.002232101897869894
+      ]
+    },
+    {
+      "year": 2020,
+      "train_through": 2018,
+      "calibration_year": 2019,
+      "training_balls": 154952,
+      "calibration_balls": 13845,
+      "test_balls": 14060,
+      "test_matches": 60,
+      "base": {
+        "mean_actual": 1.340184921763869,
+        "mean_expected": 1.3732101917266846,
+        "bias_actual_minus_expected": -0.0330252726166211,
+        "mse": 2.591135026012294,
+        "mae": 1.1971808906215353
+      },
+      "corrected": {
+        "mean_actual": 1.340184921763869,
+        "mean_expected": 1.3657936209176413,
+        "bias_actual_minus_expected": -0.025608699153772133,
+        "mse": 2.5902672239004754,
+        "mae": 1.1922231628354432
+      },
+      "mse_gain": 0.000867802111818694,
+      "mse_gain_match_bootstrap_95pct": [
+        -0.0013185151632100962,
+        0.0030423640787825418
+      ]
+    },
+    {
+      "year": 2021,
+      "train_through": 2019,
+      "calibration_year": 2020,
+      "training_balls": 231854,
+      "calibration_balls": 14060,
+      "test_balls": 13952,
+      "test_matches": 60,
+      "base": {
+        "mean_actual": 1.2973767201834863,
+        "mean_expected": 1.327052116394043,
+        "bias_actual_minus_expected": -0.029675444216390543,
+        "mse": 2.549695348420258,
+        "mae": 1.1742968657652104
+      },
+      "corrected": {
+        "mean_actual": 1.2973767201834863,
+        "mean_expected": 1.3067608037448668,
+        "bias_actual_minus_expected": -0.009384083561380515,
+        "mse": 2.5496773109744204,
+        "mae": 1.1640068786485886
+      },
+      "mse_gain": 1.8037445837393307e-05,
+      "mse_gain_match_bootstrap_95pct": [
+        -0.0020743171157537725,
+        0.0021092811281765603
+      ]
+    },
+    {
+      "year": 2022,
+      "train_through": 2020,
+      "calibration_year": 2021,
+      "training_balls": 279381,
+      "calibration_balls": 13952,
+      "test_balls": 17210,
+      "test_matches": 74,
+      "base": {
+        "mean_actual": 1.3674607786170832,
+        "mean_expected": 1.3335764408111572,
+        "bias_actual_minus_expected": 0.03388441518113614,
+        "mse": 2.865628478814063,
+        "mae": 1.2529986706014153
+      },
+      "corrected": {
+        "mean_actual": 1.3674607786170832,
+        "mean_expected": 1.3127932931013722,
+        "bias_actual_minus_expected": 0.05466748551571115,
+        "mse": 2.869301456128009,
+        "mae": 1.2438411303294739
+      },
+      "mse_gain": -0.003672977313945669,
+      "mse_gain_match_bootstrap_95pct": [
+        -0.0053907458780024075,
+        -0.0019588489724015855
+      ]
+    },
+    {
+      "year": 2023,
+      "train_through": 2021,
+      "calibration_year": 2022,
+      "training_balls": 374224,
+      "calibration_balls": 17210,
+      "test_balls": 16692,
+      "test_matches": 71,
+      "base": {
+        "mean_actual": 1.4447639587826504,
+        "mean_expected": 1.3609180450439453,
+        "bias_actual_minus_expected": 0.08384595965270712,
+        "mse": 2.956004801029605,
+        "mae": 1.271282577647484
+      },
+      "corrected": {
+        "mean_actual": 1.4447639587826504,
+        "mean_expected": 1.3875470049658358,
+        "bias_actual_minus_expected": 0.057216953816814554,
+        "mse": 2.9539917513156704,
+        "mae": 1.2830476682245349
+      },
+      "mse_gain": 0.002013049713934567,
+      "mse_gain_match_bootstrap_95pct": [
+        -0.0010340713714306737,
+        0.0049838333907539535
+      ]
+    },
+    {
+      "year": 2024,
+      "train_through": 2022,
+      "calibration_year": 2023,
+      "training_balls": 500086,
+      "calibration_balls": 16692,
+      "test_balls": 16181,
+      "test_matches": 70,
+      "base": {
+        "mean_actual": 1.5346393918793646,
+        "mean_expected": 1.3538819551467896,
+        "bias_actual_minus_expected": 0.18075736063636652,
+        "mse": 3.228469605944505,
+        "mae": 1.320892304876415
+      },
+      "corrected": {
+        "mean_actual": 1.5346393918793646,
+        "mean_expected": 1.4189421561659523,
+        "bias_actual_minus_expected": 0.11569723571341281,
+        "mse": 3.207825878231073,
+        "mae": 1.3471922140484829
+      },
+      "mse_gain": 0.020643727713431925,
+      "mse_gain_match_bootstrap_95pct": [
+        0.01481808328132469,
+        0.027083434587160497
+      ]
+    },
+    {
+      "year": 2025,
+      "train_through": 2023,
+      "calibration_year": 2024,
+      "training_balls": 614433,
+      "calibration_balls": 16181,
+      "test_balls": 15872,
+      "test_matches": 69,
+      "base": {
+        "mean_actual": 1.5589087701612903,
+        "mean_expected": 1.388932466506958,
+        "bias_actual_minus_expected": 0.16997625148900214,
+        "mse": 3.287917644439654,
+        "mae": 1.3482881323471967
+      },
+      "corrected": {
+        "mean_actual": 1.5589087701612903,
+        "mean_expected": 1.5112779160500827,
+        "bias_actual_minus_expected": 0.04763085411120778,
+        "mse": 3.258657252054923,
+        "mae": 1.3979925085991785
+      },
+      "mse_gain": 0.02926039238473077,
+      "mse_gain_match_bootstrap_95pct": [
+        0.020492345486612815,
+        0.0375672417652459
+      ]
+    },
+    {
+      "year": 2026,
+      "train_through": 2024,
+      "calibration_year": 2025,
+      "training_balls": 777290,
+      "calibration_balls": 15872,
+      "test_balls": 16345,
+      "test_matches": 71,
+      "base": {
+        "mean_actual": 1.58176812480881,
+        "mean_expected": 1.3939059972763062,
+        "bias_actual_minus_expected": 0.18786216515144027,
+        "mse": 3.4220925783494054,
+        "mae": 1.3827260612456869
+      },
+      "corrected": {
+        "mean_actual": 1.58176812480881,
+        "mean_expected": 1.5118797865641547,
+        "bias_actual_minus_expected": 0.06988833824465542,
+        "mse": 3.3874058114537693,
+        "mae": 1.4297377170769552
+      },
+      "mse_gain": 0.0346867668956361,
+      "mse_gain_match_bootstrap_95pct": [
+        0.025490083788567194,
+        0.04470063706818144
+      ]
+    }
+  ],
+  "caveat": "Exploratory design selected after viewing 2026; match bootstrap treats matches as independent and does not capture model-selection uncertainty."
+}

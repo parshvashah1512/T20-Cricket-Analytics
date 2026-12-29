@@ -1,0 +1,889 @@
+{
+  "scope": "2024 onward, eligible non-wide balls with recorded winner. Curves fitted through 2023; ball weighted. Super-over winners included.",
+  "overall": {
+    "balls": 1093052,
+    "brier": 0.167681,
+    "log_loss": 0.495889,
+    "ece_10_bins": 0.010671,
+    "calibration": [
+      {
+        "bin": 0,
+        "balls": 160796,
+        "predicted": 0.02949,
+        "observed": 0.04633
+      },
+      {
+        "bin": 1,
+        "balls": 83003,
+        "predicted": 0.15042,
+        "observed": 0.17685
+      },
+      {
+        "bin": 2,
+        "balls": 87225,
+        "predicted": 0.25097,
+        "observed": 0.27784
+      },
+      {
+        "bin": 3,
+        "balls": 101888,
+        "predicted": 0.35246,
+        "observed": 0.36149
+      },
+      {
+        "bin": 4,
+        "balls": 119020,
+        "predicted": 0.45235,
+        "observed": 0.45881
+      },
+      {
+        "bin": 5,
+        "balls": 158188,
+        "predicted": 0.54591,
+        "observed": 0.53466
+      },
+      {
+        "bin": 6,
+        "balls": 115869,
+        "predicted": 0.64764,
+        "observed": 0.64941
+      },
+      {
+        "bin": 7,
+        "balls": 87357,
+        "predicted": 0.74752,
+        "observed": 0.74199
+      },
+      {
+        "bin": 8,
+        "balls": 65616,
+        "predicted": 0.84813,
+        "observed": 0.84646
+      },
+      {
+        "bin": 9,
+        "balls": 114090,
+        "predicted": 0.97115,
+        "observed": 0.96981
+      }
+    ]
+  },
+  "groups": {
+    "('Men', 2024, 1)": {
+      "balls": 131938,
+      "brier": 0.211817,
+      "log_loss": 0.610326,
+      "ece_10_bins": 0.028506,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 6835,
+          "predicted": 0.0501,
+          "observed": 0.09247
+        },
+        {
+          "bin": 1,
+          "balls": 9678,
+          "predicted": 0.15329,
+          "observed": 0.23001
+        },
+        {
+          "bin": 2,
+          "balls": 12523,
+          "predicted": 0.25129,
+          "observed": 0.28452
+        },
+        {
+          "bin": 3,
+          "balls": 15708,
+          "predicted": 0.35408,
+          "observed": 0.35581
+        },
+        {
+          "bin": 4,
+          "balls": 21388,
+          "predicted": 0.45406,
+          "observed": 0.46535
+        },
+        {
+          "bin": 5,
+          "balls": 29661,
+          "predicted": 0.5446,
+          "observed": 0.56819
+        },
+        {
+          "bin": 6,
+          "balls": 19005,
+          "predicted": 0.64646,
+          "observed": 0.68998
+        },
+        {
+          "bin": 7,
+          "balls": 11464,
+          "predicted": 0.74563,
+          "observed": 0.72104
+        },
+        {
+          "bin": 8,
+          "balls": 4715,
+          "predicted": 0.84317,
+          "observed": 0.87847
+        },
+        {
+          "bin": 9,
+          "balls": 961,
+          "predicted": 0.92796,
+          "observed": 1.0
+        }
+      ]
+    },
+    "('Men', 2024, 2)": {
+      "balls": 116876,
+      "brier": 0.129111,
+      "log_loss": 0.394587,
+      "ece_10_bins": 0.018989,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 27731,
+          "predicted": 0.02486,
+          "observed": 0.0436
+        },
+        {
+          "bin": 1,
+          "balls": 10603,
+          "predicted": 0.14964,
+          "observed": 0.18542
+        },
+        {
+          "bin": 2,
+          "balls": 8873,
+          "predicted": 0.24967,
+          "observed": 0.27623
+        },
+        {
+          "bin": 3,
+          "balls": 8716,
+          "predicted": 0.35023,
+          "observed": 0.3536
+        },
+        {
+          "bin": 4,
+          "balls": 7237,
+          "predicted": 0.44868,
+          "observed": 0.43899
+        },
+        {
+          "bin": 5,
+          "balls": 7406,
+          "predicted": 0.55128,
+          "observed": 0.51755
+        },
+        {
+          "bin": 6,
+          "balls": 7015,
+          "predicted": 0.65007,
+          "observed": 0.63692
+        },
+        {
+          "bin": 7,
+          "balls": 7181,
+          "predicted": 0.74941,
+          "observed": 0.71564
+        },
+        {
+          "bin": 8,
+          "balls": 8409,
+          "predicted": 0.85214,
+          "observed": 0.8064
+        },
+        {
+          "bin": 9,
+          "balls": 23705,
+          "predicted": 0.97417,
+          "observed": 0.97486
+        }
+      ]
+    },
+    "('Men', 2025, 1)": {
+      "balls": 124795,
+      "brier": 0.209659,
+      "log_loss": 0.603544,
+      "ece_10_bins": 0.012359,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 5146,
+          "predicted": 0.05376,
+          "observed": 0.04897
+        },
+        {
+          "bin": 1,
+          "balls": 7829,
+          "predicted": 0.15304,
+          "observed": 0.14727
+        },
+        {
+          "bin": 2,
+          "balls": 11042,
+          "predicted": 0.25272,
+          "observed": 0.25638
+        },
+        {
+          "bin": 3,
+          "balls": 14565,
+          "predicted": 0.35278,
+          "observed": 0.33835
+        },
+        {
+          "bin": 4,
+          "balls": 19567,
+          "predicted": 0.45281,
+          "observed": 0.44539
+        },
+        {
+          "bin": 5,
+          "balls": 28053,
+          "predicted": 0.54514,
+          "observed": 0.52543
+        },
+        {
+          "bin": 6,
+          "balls": 19659,
+          "predicted": 0.64689,
+          "observed": 0.64632
+        },
+        {
+          "bin": 7,
+          "balls": 12465,
+          "predicted": 0.74521,
+          "observed": 0.71272
+        },
+        {
+          "bin": 8,
+          "balls": 5446,
+          "predicted": 0.84173,
+          "observed": 0.8318
+        },
+        {
+          "bin": 9,
+          "balls": 1023,
+          "predicted": 0.9251,
+          "observed": 0.97752
+        }
+      ]
+    },
+    "('Men', 2025, 2)": {
+      "balls": 111595,
+      "brier": 0.125873,
+      "log_loss": 0.392341,
+      "ece_10_bins": 0.022749,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 26319,
+          "predicted": 0.02604,
+          "observed": 0.05023
+        },
+        {
+          "bin": 1,
+          "balls": 9702,
+          "predicted": 0.14812,
+          "observed": 0.17007
+        },
+        {
+          "bin": 2,
+          "balls": 8724,
+          "predicted": 0.24993,
+          "observed": 0.28038
+        },
+        {
+          "bin": 3,
+          "balls": 8426,
+          "predicted": 0.34983,
+          "observed": 0.37776
+        },
+        {
+          "bin": 4,
+          "balls": 7137,
+          "predicted": 0.4491,
+          "observed": 0.49867
+        },
+        {
+          "bin": 5,
+          "balls": 6741,
+          "predicted": 0.55033,
+          "observed": 0.58997
+        },
+        {
+          "bin": 6,
+          "balls": 6871,
+          "predicted": 0.65015,
+          "observed": 0.67661
+        },
+        {
+          "bin": 7,
+          "balls": 7245,
+          "predicted": 0.75073,
+          "observed": 0.78675
+        },
+        {
+          "bin": 8,
+          "balls": 8419,
+          "predicted": 0.85194,
+          "observed": 0.86483
+        },
+        {
+          "bin": 9,
+          "balls": 22011,
+          "predicted": 0.97188,
+          "observed": 0.9726
+        }
+      ]
+    },
+    "('Men', 2026, 1)": {
+      "balls": 143428,
+      "brier": 0.203383,
+      "log_loss": 0.589019,
+      "ece_10_bins": 0.030787,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 7306,
+          "predicted": 0.05148,
+          "observed": 0.0427
+        },
+        {
+          "bin": 1,
+          "balls": 9124,
+          "predicted": 0.1519,
+          "observed": 0.15761
+        },
+        {
+          "bin": 2,
+          "balls": 11100,
+          "predicted": 0.25285,
+          "observed": 0.22955
+        },
+        {
+          "bin": 3,
+          "balls": 16506,
+          "predicted": 0.35444,
+          "observed": 0.30874
+        },
+        {
+          "bin": 4,
+          "balls": 21362,
+          "predicted": 0.45335,
+          "observed": 0.40511
+        },
+        {
+          "bin": 5,
+          "balls": 32325,
+          "predicted": 0.54541,
+          "observed": 0.49804
+        },
+        {
+          "bin": 6,
+          "balls": 22033,
+          "predicted": 0.64639,
+          "observed": 0.6276
+        },
+        {
+          "bin": 7,
+          "balls": 15059,
+          "predicted": 0.74625,
+          "observed": 0.76114
+        },
+        {
+          "bin": 8,
+          "balls": 7149,
+          "predicted": 0.84146,
+          "observed": 0.85313
+        },
+        {
+          "bin": 9,
+          "balls": 1464,
+          "predicted": 0.93264,
+          "observed": 0.93033
+        }
+      ]
+    },
+    "('Men', 2026, 2)": {
+      "balls": 126418,
+      "brier": 0.116538,
+      "log_loss": 0.366099,
+      "ece_10_bins": 0.026188,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 31846,
+          "predicted": 0.02485,
+          "observed": 0.04481
+        },
+        {
+          "bin": 1,
+          "balls": 10573,
+          "predicted": 0.14857,
+          "observed": 0.15133
+        },
+        {
+          "bin": 2,
+          "balls": 9110,
+          "predicted": 0.24997,
+          "observed": 0.28013
+        },
+        {
+          "bin": 3,
+          "balls": 8362,
+          "predicted": 0.34958,
+          "observed": 0.40134
+        },
+        {
+          "bin": 4,
+          "balls": 8120,
+          "predicted": 0.44968,
+          "observed": 0.53658
+        },
+        {
+          "bin": 5,
+          "balls": 7083,
+          "predicted": 0.54933,
+          "observed": 0.59622
+        },
+        {
+          "bin": 6,
+          "balls": 6929,
+          "predicted": 0.64986,
+          "observed": 0.68668
+        },
+        {
+          "bin": 7,
+          "balls": 7985,
+          "predicted": 0.75035,
+          "observed": 0.78222
+        },
+        {
+          "bin": 8,
+          "balls": 9531,
+          "predicted": 0.85275,
+          "observed": 0.87861
+        },
+        {
+          "bin": 9,
+          "balls": 26879,
+          "predicted": 0.97397,
+          "observed": 0.97935
+        }
+      ]
+    },
+    "('Women', 2024, 1)": {
+      "balls": 53041,
+      "brier": 0.201853,
+      "log_loss": 0.585892,
+      "ece_10_bins": 0.034724,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 3339,
+          "predicted": 0.04876,
+          "observed": 0.10572
+        },
+        {
+          "bin": 1,
+          "balls": 3988,
+          "predicted": 0.15365,
+          "observed": 0.17578
+        },
+        {
+          "bin": 2,
+          "balls": 4835,
+          "predicted": 0.25068,
+          "observed": 0.26784
+        },
+        {
+          "bin": 3,
+          "balls": 5666,
+          "predicted": 0.3541,
+          "observed": 0.40311
+        },
+        {
+          "bin": 4,
+          "balls": 7450,
+          "predicted": 0.45418,
+          "observed": 0.50188
+        },
+        {
+          "bin": 5,
+          "balls": 11281,
+          "predicted": 0.54548,
+          "observed": 0.53426
+        },
+        {
+          "bin": 6,
+          "balls": 7843,
+          "predicted": 0.64679,
+          "observed": 0.63254
+        },
+        {
+          "bin": 7,
+          "balls": 5178,
+          "predicted": 0.74657,
+          "observed": 0.78737
+        },
+        {
+          "bin": 8,
+          "balls": 2851,
+          "predicted": 0.84313,
+          "observed": 0.96668
+        },
+        {
+          "bin": 9,
+          "balls": 610,
+          "predicted": 0.92522,
+          "observed": 1.0
+        }
+      ]
+    },
+    "('Women', 2024, 2)": {
+      "balls": 45846,
+      "brier": 0.109465,
+      "log_loss": 0.338078,
+      "ece_10_bins": 0.023027,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 12835,
+          "predicted": 0.02317,
+          "observed": 0.02143
+        },
+        {
+          "bin": 1,
+          "balls": 3560,
+          "predicted": 0.14835,
+          "observed": 0.1264
+        },
+        {
+          "bin": 2,
+          "balls": 3106,
+          "predicted": 0.24875,
+          "observed": 0.25596
+        },
+        {
+          "bin": 3,
+          "balls": 2842,
+          "predicted": 0.34992,
+          "observed": 0.38107
+        },
+        {
+          "bin": 4,
+          "balls": 2535,
+          "predicted": 0.44839,
+          "observed": 0.43037
+        },
+        {
+          "bin": 5,
+          "balls": 2247,
+          "predicted": 0.54918,
+          "observed": 0.44014
+        },
+        {
+          "bin": 6,
+          "balls": 2354,
+          "predicted": 0.64971,
+          "observed": 0.50127
+        },
+        {
+          "bin": 7,
+          "balls": 2600,
+          "predicted": 0.75167,
+          "observed": 0.71615
+        },
+        {
+          "bin": 8,
+          "balls": 3155,
+          "predicted": 0.85188,
+          "observed": 0.83962
+        },
+        {
+          "bin": 9,
+          "balls": 10612,
+          "predicted": 0.97579,
+          "observed": 0.9689
+        }
+      ]
+    },
+    "('Women', 2025, 1)": {
+      "balls": 62048,
+      "brier": 0.20919,
+      "log_loss": 0.60441,
+      "ece_10_bins": 0.058162,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 4012,
+          "predicted": 0.04842,
+          "observed": 0.13958
+        },
+        {
+          "bin": 1,
+          "balls": 4554,
+          "predicted": 0.15082,
+          "observed": 0.26416
+        },
+        {
+          "bin": 2,
+          "balls": 5474,
+          "predicted": 0.25108,
+          "observed": 0.38436
+        },
+        {
+          "bin": 3,
+          "balls": 6921,
+          "predicted": 0.35499,
+          "observed": 0.418
+        },
+        {
+          "bin": 4,
+          "balls": 8912,
+          "predicted": 0.45303,
+          "observed": 0.49798
+        },
+        {
+          "bin": 5,
+          "balls": 13533,
+          "predicted": 0.54457,
+          "observed": 0.54622
+        },
+        {
+          "bin": 6,
+          "balls": 8476,
+          "predicted": 0.64698,
+          "observed": 0.67898
+        },
+        {
+          "bin": 7,
+          "balls": 5344,
+          "predicted": 0.74686,
+          "observed": 0.8299
+        },
+        {
+          "bin": 8,
+          "balls": 3345,
+          "predicted": 0.8405,
+          "observed": 0.93931
+        },
+        {
+          "bin": 9,
+          "balls": 1477,
+          "predicted": 0.93716,
+          "observed": 1.0
+        }
+      ]
+    },
+    "('Women', 2025, 2)": {
+      "balls": 53363,
+      "brier": 0.118427,
+      "log_loss": 0.366426,
+      "ece_10_bins": 0.05026,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 15668,
+          "predicted": 0.02293,
+          "observed": 0.01876
+        },
+        {
+          "bin": 1,
+          "balls": 3846,
+          "predicted": 0.14894,
+          "observed": 0.10322
+        },
+        {
+          "bin": 2,
+          "balls": 2914,
+          "predicted": 0.24821,
+          "observed": 0.19286
+        },
+        {
+          "bin": 3,
+          "balls": 2811,
+          "predicted": 0.34937,
+          "observed": 0.31946
+        },
+        {
+          "bin": 4,
+          "balls": 2868,
+          "predicted": 0.45101,
+          "observed": 0.37029
+        },
+        {
+          "bin": 5,
+          "balls": 3114,
+          "predicted": 0.55,
+          "observed": 0.45087
+        },
+        {
+          "bin": 6,
+          "balls": 3035,
+          "predicted": 0.6491,
+          "observed": 0.57166
+        },
+        {
+          "bin": 7,
+          "balls": 3043,
+          "predicted": 0.75143,
+          "observed": 0.63391
+        },
+        {
+          "bin": 8,
+          "balls": 3839,
+          "predicted": 0.85147,
+          "observed": 0.70279
+        },
+        {
+          "bin": 9,
+          "balls": 12225,
+          "predicted": 0.9757,
+          "observed": 0.93546
+        }
+      ]
+    },
+    "('Women', 2026, 1)": {
+      "balls": 65971,
+      "brier": 0.211058,
+      "log_loss": 0.606568,
+      "ece_10_bins": 0.027626,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 3503,
+          "predicted": 0.05113,
+          "observed": 0.08164
+        },
+        {
+          "bin": 1,
+          "balls": 4270,
+          "predicted": 0.15197,
+          "observed": 0.23044
+        },
+        {
+          "bin": 2,
+          "balls": 5556,
+          "predicted": 0.25398,
+          "observed": 0.32937
+        },
+        {
+          "bin": 3,
+          "balls": 7759,
+          "predicted": 0.35372,
+          "observed": 0.39129
+        },
+        {
+          "bin": 4,
+          "balls": 9350,
+          "predicted": 0.45276,
+          "observed": 0.47262
+        },
+        {
+          "bin": 5,
+          "balls": 13776,
+          "predicted": 0.54413,
+          "observed": 0.54341
+        },
+        {
+          "bin": 6,
+          "balls": 9310,
+          "predicted": 0.64804,
+          "observed": 0.64071
+        },
+        {
+          "bin": 7,
+          "balls": 6498,
+          "predicted": 0.74581,
+          "observed": 0.70268
+        },
+        {
+          "bin": 8,
+          "balls": 4452,
+          "predicted": 0.84636,
+          "observed": 0.85759
+        },
+        {
+          "bin": 9,
+          "balls": 1497,
+          "predicted": 0.92859,
+          "observed": 0.97929
+        }
+      ]
+    },
+    "('Women', 2026, 2)": {
+      "balls": 57733,
+      "brier": 0.124441,
+      "log_loss": 0.378907,
+      "ece_10_bins": 0.02763,
+      "calibration": [
+        {
+          "bin": 0,
+          "balls": 16256,
+          "predicted": 0.02385,
+          "observed": 0.03248
+        },
+        {
+          "bin": 1,
+          "balls": 5276,
+          "predicted": 0.14664,
+          "observed": 0.17267
+        },
+        {
+          "bin": 2,
+          "balls": 3968,
+          "predicted": 0.24714,
+          "observed": 0.31704
+        },
+        {
+          "bin": 3,
+          "balls": 3606,
+          "predicted": 0.34749,
+          "observed": 0.38935
+        },
+        {
+          "bin": 4,
+          "balls": 3094,
+          "predicted": 0.45073,
+          "observed": 0.46639
+        },
+        {
+          "bin": 5,
+          "balls": 2968,
+          "predicted": 0.54935,
+          "observed": 0.52358
+        },
+        {
+          "bin": 6,
+          "balls": 3339,
+          "predicted": 0.65185,
+          "observed": 0.63732
+        },
+        {
+          "bin": 7,
+          "balls": 3295,
+          "predicted": 0.74972,
+          "observed": 0.68346
+        },
+        {
+          "bin": 8,
+          "balls": 4305,
+          "predicted": 0.8525,
+          "observed": 0.75981
+        },
+        {
+          "bin": 9,
+          "balls": 11626,
+          "predicted": 0.97277,
+          "observed": 0.9643
+        }
+      ]
+    }
+  }
+}
