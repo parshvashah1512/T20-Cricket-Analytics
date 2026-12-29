@@ -1,6 +1,6 @@
-@font-face{font-family:DM Sans;src:url('./fonts/DMSans_400Regular.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:DM Sans;src:url('./fonts/DMSans_700Bold.ttf') format('truetype');font-weight:700;font-display:swap}
-@font-face{font-family:DM Mono;src:url('./fonts/DMMono_400Regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:DM Sans;src:url('./DMSans_400Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:DM Sans;src:url('./DMSans_700Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:DM Mono;src:url('./DMMono_400Regular.ttf') format('truetype');font-display:swap}
 :root{color-scheme:light;--bg:#f5f3ef;--panel:#fdfcfb;--alt:#eeece7;--line:#dedbd4;--ink:#202421;--muted:#656b63;--green:#194b38;--green2:#28744c;--amber:#b96316;--shadow:0 2px 5px #29281f0b;--mono:'DM Mono',ui-monospace,Consolas,monospace}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:15px;line-height:1.45}

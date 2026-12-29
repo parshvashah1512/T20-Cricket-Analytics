@@ -474,9 +474,9 @@ function aboutPage(){
  `<section class="panel phase"><h3>Coverage</h3><p>${fmt(M.matches.length,0)} matches across ${M.competitions.length} competition groups, including The Hundred. Conventional statistics cover the supplied archive. Contextual metrics exclude shortened, rain-adjusted and incomplete matches. The Hundred has conventional statistics only.</p>
  <h3>RAA and WAA</h3><p>Batting RAA is runs scored minus expected runs. Batting WAA is expected wickets minus wickets lost. Bowling reverses the team’s contextual run and wicket values. Team wickets include run-outs, so contextual WAA can differ from conventional credited bowling wickets. Expectations use balls left, wickets down, par and innings.</p>
  <h3>Impact</h3><p>Impact measures the change in projected final runs after a delivery using a fitted DL-style resource curve. Bowling reverses the team’s ball Impact. Non-wide team runs and wickets are used for contextual metrics, including extras. Wicket value is assigned to the dismissed batter. Impact / 100 is per 100 model balls.</p>
- <h3>Adjusted Impact</h3><p>Experimental opponent ratings are fitted retrospectively across the supplied T20 data, separately by gender, with a 200-ball shrinkage prior. The adjustment adds the opponent’s role rating per model ball. Cross-league strength is not separately calibrated. Published Primer figures differ substantially from this model. See the <a href="audit/primer_ipl_2026_v2.csv">validation comparison</a> and <a href="audit/adjustment_diagnostics.json">sensitivity results</a>.</p>
+ <h3>Adjusted Impact</h3><p>Experimental opponent ratings are fitted retrospectively across the supplied T20 data, separately by gender, with a 200-ball shrinkage prior. The adjustment adds the opponent’s role rating per model ball. Cross-league strength is not separately calibrated. Published Primer figures differ substantially from this model. See the <a href="audit-primer_ipl_2026_v2.csv">validation comparison</a> and <a href="audit-adjustment_diagnostics.json">sensitivity results</a>.</p>
  <h3>WPA</h3><p>Win Probability Added measures the change in estimated win probability. The model uses a score-ratio curve. A WPA of +0.05 represents five percentage points.</p>
- <h3>Sources and limitations</h3><p>Ball data from <a href="https://cricsheet.org/">Cricsheet</a>. Methodology informed by <a href="https://hganjoo.github.io/t20basics/">Himanish Ganjoo’s T20 Primer</a>. The men’s baseline is fitted retrospectively on the Primer’s five-competition cohort from 2015 to the archive end. Other men’s competitions use that baseline as an approximation. Women’s models use all supplied competitions through 2023. See the <a href="audit/full_validation.html">combined validation report</a>, <a href="audit/validation_summary.json">validation summary</a>, <a href="audit/primer_ipl_2026_v2.csv">player comparisons</a> and <a href="audit/wpa_holdout_validation.json">WPA holdout calibration</a>. This independent model still differs from the published results. Bowling styles and batting positions may be incomplete or inferred. Some players retain Cricsheet’s abbreviated names.</p></section>`+coveragePanel();
+ <h3>Sources and limitations</h3><p>Ball data from <a href="https://cricsheet.org/">Cricsheet</a>. Methodology informed by <a href="https://hganjoo.github.io/t20basics/">Himanish Ganjoo’s T20 Primer</a>. The men’s baseline is fitted retrospectively on the Primer’s five-competition cohort from 2015 to the archive end. Other men’s competitions use that baseline as an approximation. Women’s models use all supplied competitions through 2023. See the <a href="audit-full_validation.html">combined validation report</a>, <a href="audit-validation_summary.json">validation summary</a>, <a href="audit-primer_ipl_2026_v2.csv">player comparisons</a> and <a href="audit-wpa_holdout_validation.json">WPA holdout calibration</a>. This independent model still differs from the published results. Bowling styles and batting positions may be incomplete or inferred. Some players retain Cricsheet’s abbreviated names.</p></section>`+coveragePanel();
 }
 function render(keep=false){
  if(!M)return;
@@ -603,9 +603,14 @@ async function loadSelection(choice){
   for(let i=0;i<ids.length;i+=4){
    const batch=await Promise.all(ids.slice(i,i+4).map(async id=>{
     if(competitionCache.has(id))return competitionCache.get(id);
-    const response=await fetch('./data/competitions/'+id+'.json');
-    if(!response.ok)throw Error('Competition data could not be loaded.');
-    const part=await response.json();competitionCache.set(id,part);return part;
+    const names=id===26?['c26a.json','c26b.json']:['c'+id+'.json'];
+    const chunks=await Promise.all(names.map(async name=>{
+     const response=await fetch('./'+name);
+     if(!response.ok)throw Error('Competition data could not be loaded: '+name);
+     return await response.json();
+    }));
+    const part=chunks.length===1?chunks[0]:chunks.flat();
+    competitionCache.set(id,part);return part;
    }));
    parts.push(...batch);status.textContent='Loading '+Math.min(i+4,ids.length)+' / '+ids.length;
    await new Promise(resolve=>setTimeout(resolve,0));
@@ -637,9 +642,9 @@ async function openPlayer(id){
 async function init(){
  try{if(localStorage.getItem('ipl-theme')==='dark')document.body.classList.add('dark');}catch{}
  try{
-  const resp=await fetch('./data/meta.json');if(!resp.ok)throw Error('Metadata could not be loaded.');
+  const resp=await fetch('./meta.json');if(!resp.ok)throw Error('Metadata could not be loaded.');
   M=await resp.json();
-  try{const audit=await fetch('./data/coverage-audit.json');if(audit.ok)coverageAudit=await audit.json();}catch{}
+  try{const audit=await fetch('./coverage-audit.json');if(audit.ok)coverageAudit=await audit.json();}catch{}
   const ipl=M.competitions.findIndex(c=>c==='Indian Premier League · Men');
   $('#competition').innerHTML='<option value="all">All T20 competitions</option>'+M.competitions.map((c,i)=>'<option value="'+i+'">'+esc(c)+'</option>').join('');
   $('#competition').addEventListener('change',e=>loadSelection(e.target.value));
