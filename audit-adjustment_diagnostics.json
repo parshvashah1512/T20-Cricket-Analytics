@@ -1,0 +1,534 @@
+{
+  "Men": {
+    "50.0": {
+      "iterations": 163,
+      "maxChange": 9.153983959730994e-10,
+      "batTop10": [
+        {
+          "player": "David Warner",
+          "impact": 1532.38
+        },
+        {
+          "player": "Jos Buttler",
+          "impact": 1502.04
+        },
+        {
+          "player": "Suryakumar Yadav",
+          "impact": 1460.62
+        },
+        {
+          "player": "Andre Russell",
+          "impact": 1329.19
+        },
+        {
+          "player": "Chris Gayle",
+          "impact": 1300.49
+        },
+        {
+          "player": "Finn Allen",
+          "impact": 1136.25
+        },
+        {
+          "player": "AB de Villiers",
+          "impact": 1061.65
+        },
+        {
+          "player": "Tim David",
+          "impact": 1057.04
+        },
+        {
+          "player": "KL Rahul",
+          "impact": 1045.94
+        },
+        {
+          "player": "Kieron Pollard",
+          "impact": 1019.39
+        }
+      ],
+      "bowlTop10": [
+        {
+          "player": "Sunil Narine",
+          "impact": 5206.38
+        },
+        {
+          "player": "Rashid Khan",
+          "impact": 3681.8
+        },
+        {
+          "player": "Imran Tahir",
+          "impact": 2929.99
+        },
+        {
+          "player": "Wanindu Hasaranga",
+          "impact": 1918.82
+        },
+        {
+          "player": "Shakib Al Hasan",
+          "impact": 1899.92
+        },
+        {
+          "player": "Shadab Khan",
+          "impact": 1786.65
+        },
+        {
+          "player": "Sandeep Lamichhane",
+          "impact": 1739.87
+        },
+        {
+          "player": "Jasprit Bumrah",
+          "impact": 1736.46
+        },
+        {
+          "player": "Imad Wasim",
+          "impact": 1695.23
+        },
+        {
+          "player": "Yuzvendra Chahal",
+          "impact": 1637.32
+        }
+      ]
+    },
+    "200": {
+      "iterations": 76,
+      "maxChange": 8.155947939583741e-10,
+      "batTop10": [
+        {
+          "player": "David Warner",
+          "impact": 1450.7
+        },
+        {
+          "player": "Jos Buttler",
+          "impact": 1423.97
+        },
+        {
+          "player": "Suryakumar Yadav",
+          "impact": 1400.2
+        },
+        {
+          "player": "Andre Russell",
+          "impact": 1281.06
+        },
+        {
+          "player": "Chris Gayle",
+          "impact": 1269.57
+        },
+        {
+          "player": "Finn Allen",
+          "impact": 1120.32
+        },
+        {
+          "player": "Tim David",
+          "impact": 1019.94
+        },
+        {
+          "player": "AB de Villiers",
+          "impact": 1008.6
+        },
+        {
+          "player": "KL Rahul",
+          "impact": 972.71
+        },
+        {
+          "player": "Kieron Pollard",
+          "impact": 964.45
+        }
+      ],
+      "bowlTop10": [
+        {
+          "player": "Sunil Narine",
+          "impact": 4944.61
+        },
+        {
+          "player": "Rashid Khan",
+          "impact": 3496.17
+        },
+        {
+          "player": "Imran Tahir",
+          "impact": 2813.99
+        },
+        {
+          "player": "Wanindu Hasaranga",
+          "impact": 1813.68
+        },
+        {
+          "player": "Shakib Al Hasan",
+          "impact": 1801.54
+        },
+        {
+          "player": "Sandeep Lamichhane",
+          "impact": 1732.64
+        },
+        {
+          "player": "Shadab Khan",
+          "impact": 1680.56
+        },
+        {
+          "player": "Jasprit Bumrah",
+          "impact": 1591.86
+        },
+        {
+          "player": "Imad Wasim",
+          "impact": 1586.22
+        },
+        {
+          "player": "Yuzvendra Chahal",
+          "impact": 1483.86
+        }
+      ]
+    },
+    "500.0": {
+      "iterations": 59,
+      "maxChange": 8.901169523678476e-10,
+      "batTop10": [
+        {
+          "player": "David Warner",
+          "impact": 1442.11
+        },
+        {
+          "player": "Jos Buttler",
+          "impact": 1421.43
+        },
+        {
+          "player": "Suryakumar Yadav",
+          "impact": 1378.11
+        },
+        {
+          "player": "Chris Gayle",
+          "impact": 1311.78
+        },
+        {
+          "player": "Andre Russell",
+          "impact": 1282.25
+        },
+        {
+          "player": "Finn Allen",
+          "impact": 1130.12
+        },
+        {
+          "player": "Tim David",
+          "impact": 1018.21
+        },
+        {
+          "player": "AB de Villiers",
+          "impact": 1000.34
+        },
+        {
+          "player": "Kieron Pollard",
+          "impact": 981.54
+        },
+        {
+          "player": "Aaron Finch",
+          "impact": 961.03
+        }
+      ],
+      "bowlTop10": [
+        {
+          "player": "Sunil Narine",
+          "impact": 4826.97
+        },
+        {
+          "player": "Rashid Khan",
+          "impact": 3407.55
+        },
+        {
+          "player": "Imran Tahir",
+          "impact": 2780.57
+        },
+        {
+          "player": "Shakib Al Hasan",
+          "impact": 1782.2
+        },
+        {
+          "player": "Wanindu Hasaranga",
+          "impact": 1757.64
+        },
+        {
+          "player": "Sandeep Lamichhane",
+          "impact": 1723.26
+        },
+        {
+          "player": "Shadab Khan",
+          "impact": 1647.62
+        },
+        {
+          "player": "Imad Wasim",
+          "impact": 1555.05
+        },
+        {
+          "player": "Jasprit Bumrah",
+          "impact": 1505.18
+        },
+        {
+          "player": "Yuzvendra Chahal",
+          "impact": 1392.17
+        }
+      ]
+    }
+  },
+  "Women": {
+    "50.0": {
+      "iterations": 179,
+      "maxChange": 9.814178775213733e-10,
+      "batTop10": [
+        {
+          "player": "BL Mooney",
+          "impact": 2190.31
+        },
+        {
+          "player": "SFM Devine",
+          "impact": 1613.43
+        },
+        {
+          "player": "S Mandhana",
+          "impact": 1504.44
+        },
+        {
+          "player": "DN Wyatt",
+          "impact": 1253.88
+        },
+        {
+          "player": "EA Perry",
+          "impact": 1222.76
+        },
+        {
+          "player": "Shafali Verma",
+          "impact": 1091.32
+        },
+        {
+          "player": "NR Sciver-Brunt",
+          "impact": 1023.33
+        },
+        {
+          "player": "HC Knight",
+          "impact": 932.68
+        },
+        {
+          "player": "H Kaur",
+          "impact": 903.97
+        },
+        {
+          "player": "MM Lanning",
+          "impact": 868.62
+        }
+      ],
+      "bowlTop10": [
+        {
+          "player": "M Kapp",
+          "impact": 1606.58
+        },
+        {
+          "player": "AC Kerr",
+          "impact": 1402.79
+        },
+        {
+          "player": "S Ecclestone",
+          "impact": 1402.66
+        },
+        {
+          "player": "HK Matthews",
+          "impact": 1020.63
+        },
+        {
+          "player": "A Wellington",
+          "impact": 990.1
+        },
+        {
+          "player": "JL Jonassen",
+          "impact": 927.43
+        },
+        {
+          "player": "S Ismail",
+          "impact": 904.06
+        },
+        {
+          "player": "S Glenn",
+          "impact": 878.52
+        },
+        {
+          "player": "G Wareham",
+          "impact": 845.37
+        },
+        {
+          "player": "ML Schutt",
+          "impact": 816.14
+        }
+      ]
+    },
+    "200": {
+      "iterations": 94,
+      "maxChange": 9.908120088275574e-10,
+      "batTop10": [
+        {
+          "player": "BL Mooney",
+          "impact": 1996.51
+        },
+        {
+          "player": "SFM Devine",
+          "impact": 1466.3
+        },
+        {
+          "player": "S Mandhana",
+          "impact": 1400.16
+        },
+        {
+          "player": "DN Wyatt",
+          "impact": 1155.76
+        },
+        {
+          "player": "EA Perry",
+          "impact": 1040.3
+        },
+        {
+          "player": "Shafali Verma",
+          "impact": 1039.89
+        },
+        {
+          "player": "NR Sciver-Brunt",
+          "impact": 908.94
+        },
+        {
+          "player": "HC Knight",
+          "impact": 812.49
+        },
+        {
+          "player": "H Kaur",
+          "impact": 777.99
+        },
+        {
+          "player": "MM Lanning",
+          "impact": 731.11
+        }
+      ],
+      "bowlTop10": [
+        {
+          "player": "M Kapp",
+          "impact": 1354.7
+        },
+        {
+          "player": "AC Kerr",
+          "impact": 1183.94
+        },
+        {
+          "player": "S Ecclestone",
+          "impact": 1178.29
+        },
+        {
+          "player": "T Putthawong",
+          "impact": 844.8
+        },
+        {
+          "player": "A Wellington",
+          "impact": 806.87
+        },
+        {
+          "player": "HK Matthews",
+          "impact": 800.86
+        },
+        {
+          "player": "S Laomi",
+          "impact": 776.21
+        },
+        {
+          "player": "S Glenn",
+          "impact": 758.19
+        },
+        {
+          "player": "S Ismail",
+          "impact": 706.59
+        },
+        {
+          "player": "C Aweko",
+          "impact": 700.09
+        }
+      ]
+    },
+    "500.0": {
+      "iterations": 65,
+      "maxChange": 9.020138247439746e-10,
+      "batTop10": [
+        {
+          "player": "BL Mooney",
+          "impact": 2005.39
+        },
+        {
+          "player": "SFM Devine",
+          "impact": 1489.1
+        },
+        {
+          "player": "S Mandhana",
+          "impact": 1412.4
+        },
+        {
+          "player": "DN Wyatt",
+          "impact": 1181.29
+        },
+        {
+          "player": "Shafali Verma",
+          "impact": 1051.07
+        },
+        {
+          "player": "EA Perry",
+          "impact": 1045.06
+        },
+        {
+          "player": "NR Sciver-Brunt",
+          "impact": 923.36
+        },
+        {
+          "player": "HC Knight",
+          "impact": 817.73
+        },
+        {
+          "player": "H Kaur",
+          "impact": 776.4
+        },
+        {
+          "player": "MM Lanning",
+          "impact": 733.5
+        }
+      ],
+      "bowlTop10": [
+        {
+          "player": "M Kapp",
+          "impact": 1256.6
+        },
+        {
+          "player": "AC Kerr",
+          "impact": 1111.55
+        },
+        {
+          "player": "S Ecclestone",
+          "impact": 1083.12
+        },
+        {
+          "player": "T Putthawong",
+          "impact": 851.76
+        },
+        {
+          "player": "S Laomi",
+          "impact": 791.47
+        },
+        {
+          "player": "A Wellington",
+          "impact": 745.27
+        },
+        {
+          "player": "KY Chan",
+          "impact": 730.83
+        },
+        {
+          "player": "S Glenn",
+          "impact": 717.94
+        },
+        {
+          "player": "HK Matthews",
+          "impact": 711.97
+        },
+        {
+          "player": "C Aweko",
+          "impact": 698.88
+        }
+      ]
+    }
+  }
+}

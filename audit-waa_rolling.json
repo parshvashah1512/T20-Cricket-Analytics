@@ -1,0 +1,194 @@
+[
+  {
+    "year": 2019,
+    "train_through": 2017,
+    "calibration_year": 2018,
+    "balls": 13845,
+    "matches": 59,
+    "base": {
+      "expected_wickets_per_100": 5.510336875915527,
+      "observed_wickets_per_100": 4.839292163235825,
+      "brier": 0.04567358949107628,
+      "bias_wickets_per_100": -0.6710447027133061
+    },
+    "candidate": {
+      "expected_wickets_per_100": 5.296647522869051,
+      "observed_wickets_per_100": 4.839292163235825,
+      "brier": 0.04569232492259847,
+      "bias_wickets_per_100": -0.45735535963322627
+    },
+    "brier_gain": -1.8735431522188112e-05,
+    "gain_95pct": [
+      -7.373056013584344e-05,
+      3.332067127675407e-05
+    ]
+  },
+  {
+    "year": 2020,
+    "train_through": 2018,
+    "calibration_year": 2019,
+    "balls": 14060,
+    "matches": 60,
+    "base": {
+      "expected_wickets_per_100": 5.469578266143799,
+      "observed_wickets_per_100": 4.751066856330014,
+      "brier": 0.04487585035468604,
+      "bias_wickets_per_100": -0.7185112390465833
+    },
+    "candidate": {
+      "expected_wickets_per_100": 5.046102552493885,
+      "observed_wickets_per_100": 4.751066856330014,
+      "brier": 0.04484213075539109,
+      "bias_wickets_per_100": -0.29503569616387093
+    },
+    "brier_gain": 3.371959929494697e-05,
+    "gain_95pct": [
+      -3.995392818508131e-06,
+      7.134828707595407e-05
+    ]
+  },
+  {
+    "year": 2021,
+    "train_through": 2019,
+    "calibration_year": 2020,
+    "balls": 13952,
+    "matches": 60,
+    "base": {
+      "expected_wickets_per_100": 5.47132682800293,
+      "observed_wickets_per_100": 5.124713302752293,
+      "brier": 0.04795884588245041,
+      "bias_wickets_per_100": -0.3466135586201803
+    },
+    "candidate": {
+      "expected_wickets_per_100": 4.956466175437592,
+      "observed_wickets_per_100": 5.124713302752293,
+      "brier": 0.04797551393628628,
+      "bias_wickets_per_100": 0.1682471273147021
+    },
+    "brier_gain": -1.666805383587167e-05,
+    "gain_95pct": [
+      -5.5337785212422476e-05,
+      1.8937206898507192e-05
+    ]
+  },
+  {
+    "year": 2022,
+    "train_through": 2020,
+    "calibration_year": 2021,
+    "balls": 17210,
+    "matches": 74,
+    "base": {
+      "expected_wickets_per_100": 5.457401275634766,
+      "observed_wickets_per_100": 5.281812899477048,
+      "brier": 0.04955602699679451,
+      "bias_wickets_per_100": -0.1755883256574137
+    },
+    "candidate": {
+      "expected_wickets_per_100": 5.2687109780812795,
+      "observed_wickets_per_100": 5.281812899477048,
+      "brier": 0.04956866533744903,
+      "bias_wickets_per_100": 0.013101921395768469
+    },
+    "brier_gain": -1.2638340654515918e-05,
+    "gain_95pct": [
+      -3.874046211898954e-05,
+      1.3528450347502623e-05
+    ]
+  },
+  {
+    "year": 2023,
+    "train_through": 2021,
+    "calibration_year": 2022,
+    "balls": 16692,
+    "matches": 71,
+    "base": {
+      "expected_wickets_per_100": 5.622830867767334,
+      "observed_wickets_per_100": 5.277977474239156,
+      "brier": 0.049502844166810306,
+      "bias_wickets_per_100": -0.3448532039258096
+    },
+    "candidate": {
+      "expected_wickets_per_100": 5.456550008610477,
+      "observed_wickets_per_100": 5.277977474239156,
+      "brier": 0.04949756291788696,
+      "bias_wickets_per_100": -0.17857253437131992
+    },
+    "brier_gain": 5.281248923336928e-06,
+    "gain_95pct": [
+      -7.787354189491115e-06,
+      1.814071653775834e-05
+    ]
+  },
+  {
+    "year": 2024,
+    "train_through": 2022,
+    "calibration_year": 2023,
+    "balls": 16181,
+    "matches": 70,
+    "base": {
+      "expected_wickets_per_100": 5.759867191314697,
+      "observed_wickets_per_100": 5.339595822260676,
+      "brier": 0.05006381899789591,
+      "bias_wickets_per_100": -0.4202714535801927
+    },
+    "candidate": {
+      "expected_wickets_per_100": 5.485813456231454,
+      "observed_wickets_per_100": 5.339595822260676,
+      "brier": 0.05004487392688175,
+      "bias_wickets_per_100": -0.146217633970778
+    },
+    "brier_gain": 1.894507101415267e-05,
+    "gain_95pct": [
+      -8.39246793154421e-06,
+      4.489616863401132e-05
+    ]
+  },
+  {
+    "year": 2025,
+    "train_through": 2023,
+    "calibration_year": 2024,
+    "balls": 15872,
+    "matches": 69,
+    "base": {
+      "expected_wickets_per_100": 5.815025329589844,
+      "observed_wickets_per_100": 5.178931451612903,
+      "brier": 0.04866081557333547,
+      "bias_wickets_per_100": -0.6360936286059329
+    },
+    "candidate": {
+      "expected_wickets_per_100": 5.515871882491444,
+      "observed_wickets_per_100": 5.178931451612903,
+      "brier": 0.04862043066059911,
+      "bias_wickets_per_100": -0.33694043087854064
+    },
+    "brier_gain": 4.038491273635796e-05,
+    "gain_95pct": [
+      7.214105238281998e-06,
+      7.422129959186631e-05
+    ]
+  },
+  {
+    "year": 2026,
+    "train_through": 2024,
+    "calibration_year": 2025,
+    "balls": 16345,
+    "matches": 71,
+    "base": {
+      "expected_wickets_per_100": 5.893031120300293,
+      "observed_wickets_per_100": 5.200367084735393,
+      "brier": 0.049004157016101196,
+      "bias_wickets_per_100": -0.6926643209456121
+    },
+    "candidate": {
+      "expected_wickets_per_100": 5.393440933344933,
+      "observed_wickets_per_100": 5.200367084735393,
+      "brier": 0.04895932837998864,
+      "bias_wickets_per_100": -0.19307384860953955
+    },
+    "brier_gain": 4.4828636112553255e-05,
+    "gain_95pct": [
+      -1.8132596846371576e-06,
+      8.861435169436211e-05
+    ]
+  }
+]

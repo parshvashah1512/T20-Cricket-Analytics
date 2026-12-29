@@ -1,0 +1,62 @@
+[
+  {
+    "group": "Men",
+    "lambda": 1.0,
+    "passed": true
+  },
+  {
+    "group": "Men",
+    "lambda": 1.1,
+    "passed": true
+  },
+  {
+    "group": "Men",
+    "lambda": 1.25,
+    "passed": true
+  },
+  {
+    "group": "Men",
+    "lambda": 1.5,
+    "passed": true
+  },
+  {
+    "group": "Men",
+    "lambda": 2.0,
+    "passed": true
+  },
+  {
+    "group": "Men",
+    "lambda": 4.0,
+    "passed": true
+  },
+  {
+    "group": "Women",
+    "lambda": 1.0,
+    "passed": true
+  },
+  {
+    "group": "Women",
+    "lambda": 1.1,
+    "passed": true
+  },
+  {
+    "group": "Women",
+    "lambda": 1.25,
+    "passed": true
+  },
+  {
+    "group": "Women",
+    "lambda": 1.5,
+    "passed": true
+  },
+  {
+    "group": "Women",
+    "lambda": 2.0,
+    "passed": true
+  },
+  {
+    "group": "Women",
+    "lambda": 4.0,
+    "passed": true
+  }
+]

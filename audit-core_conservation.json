@@ -1,0 +1,240 @@
+[
+  {
+    "competition": "Bangladesh Premier League \u00b7 Men",
+    "contextRows": 38382,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -3e-05
+  },
+  {
+    "competition": "Big Bash League \u00b7 Men",
+    "contextRows": 51244,
+    "raaResidual": 0.0,
+    "waaResidual": -0.0,
+    "impactResidual": -2e-05
+  },
+  {
+    "competition": "CSA T20 Challenge \u00b7 Men",
+    "contextRows": 22400,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -2e-05
+  },
+  {
+    "competition": "Caribbean Premier League \u00b7 Men",
+    "contextRows": 32808,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 2e-05
+  },
+  {
+    "competition": "Charlotte Edwards Cup \u00b7 Women",
+    "contextRows": 9761,
+    "raaResidual": 0.0,
+    "waaResidual": -0.0,
+    "impactResidual": 6e-05
+  },
+  {
+    "competition": "Cricket Ireland Inter-Provincial Twenty20 Trophy \u00b7 Men",
+    "contextRows": 7527,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -3e-05
+  },
+  {
+    "competition": "European T20 Premier League \u00b7 Men",
+    "contextRows": 2125,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 0.0
+  },
+  {
+    "competition": "FairBreak Invitational Tournament \u00b7 Women",
+    "contextRows": 2994,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -3e-05
+  },
+  {
+    "competition": "Indian Premier League \u00b7 Men",
+    "contextRows": 99162,
+    "raaResidual": 0.0,
+    "waaResidual": -0.0,
+    "impactResidual": 8e-05
+  },
+  {
+    "competition": "International League T20 \u00b7 Men",
+    "contextRows": 13654,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -3e-05
+  },
+  {
+    "competition": "Lanka Premier League \u00b7 Men",
+    "contextRows": 10853,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -5e-05
+  },
+  {
+    "competition": "Major Clubs T20 Tournament \u00b7 Men",
+    "contextRows": 7183,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 0.0
+  },
+  {
+    "competition": "Major League Cricket \u00b7 Men",
+    "contextRows": 8524,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 0.0
+  },
+  {
+    "competition": "Mzansi Super League \u00b7 Men",
+    "contextRows": 4086,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -2e-05
+  },
+  {
+    "competition": "Nepal Premier League \u00b7 Men",
+    "contextRows": 7648,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 1e-05
+  },
+  {
+    "competition": "New Zealand Cricket Women's Twenty20 \u00b7 Women",
+    "contextRows": 3467,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -4e-05
+  },
+  {
+    "competition": "Other International T20 \u00b7 Men",
+    "contextRows": 17209,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 1e-05
+  },
+  {
+    "competition": "Other International T20 \u00b7 Women",
+    "contextRows": 5478,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -8e-05
+  },
+  {
+    "competition": "Pakistan Super League \u00b7 Men",
+    "contextRows": 28473,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -5e-05
+  },
+  {
+    "competition": "SA20 \u00b7 Men",
+    "contextRows": 9672,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 6e-05
+  },
+  {
+    "competition": "Super Smash \u00b7 Men",
+    "contextRows": 20081,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 3e-05
+  },
+  {
+    "competition": "Super Smash \u00b7 Women",
+    "contextRows": 10415,
+    "raaResidual": 0.0,
+    "waaResidual": -0.0,
+    "impactResidual": -4e-05
+  },
+  {
+    "competition": "Syed Mushtaq Ali Trophy \u00b7 Men",
+    "contextRows": 65542,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 0.00011
+  },
+  {
+    "competition": "T20 Blast \u00b7 Men",
+    "contextRows": 119094,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -6e-05
+  },
+  {
+    "competition": "T20 Blast \u00b7 Women",
+    "contextRows": 8685,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 2e-05
+  },
+  {
+    "competition": "T20 Blaze \u00b7 Women",
+    "contextRows": 1111,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 2e-05
+  },
+  {
+    "competition": "T20 Internationals \u00b7 Men",
+    "contextRows": 269581,
+    "raaResidual": 0.0,
+    "waaResidual": -0.0,
+    "impactResidual": 0.00014
+  },
+  {
+    "competition": "T20 Internationals \u00b7 Women",
+    "contextRows": 160180,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 0.00023
+  },
+  {
+    "competition": "Women's Big Bash League \u00b7 Women",
+    "contextRows": 41195,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 1e-05
+  },
+  {
+    "competition": "Women's Caribbean Premier League \u00b7 Women",
+    "contextRows": 2365,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -2e-05
+  },
+  {
+    "competition": "Women's Cricket Super League \u00b7 Women",
+    "contextRows": 7058,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": -2e-05
+  },
+  {
+    "competition": "Women's Premier League \u00b7 Women",
+    "contextRows": 7147,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 4e-05
+  },
+  {
+    "competition": "Women's T20 Challenge Match \u00b7 Women",
+    "contextRows": 84,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 0.0
+  },
+  {
+    "competition": "Women's T20 Challenge \u00b7 Women",
+    "contextRows": 976,
+    "raaResidual": 0.0,
+    "waaResidual": 0.0,
+    "impactResidual": 2e-05
+  }
+]

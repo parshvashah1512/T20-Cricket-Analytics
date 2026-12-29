@@ -1,0 +1,13 @@
+role,curve,run_attribution,wicket_attribution,lambda,regular_impact,short_match_estimate,with_fixed_quota_short_match
+Batting,Released,team,team,fitted,134.028956,-14.937303,119.091653
+Bowling,Released,team,team,fitted,-6.174501,-0.765428,-6.939929
+Batting,Released,player,team,fitted,119.028956,-14.937303,104.091653
+Bowling,Released,player,team,fitted,3.825499,-0.765428,3.060071
+Batting,Released,player,credited,fitted,119.028956,-14.937303,104.091653
+Bowling,Released,player,credited,fitted,-9.921474,-0.765428,-10.686903
+Batting,Released,team,team,standard,238.215217,-12.836683,225.378534
+Bowling,Released,team,team,standard,-67.383375,-3.802098,-71.185473
+Batting,Pre-2024 fit,team,team,fitted,130.87061,-14.290317,116.580293
+Bowling,Pre-2024 fit,team,team,fitted,-3.325524,-0.844191,-4.169716
+Batting,Pre-2024 fit,player,credited,fitted,115.87061,-14.290317,101.580293
+Bowling,Pre-2024 fit,player,credited,fitted,-6.359648,-0.844191,-7.203839
