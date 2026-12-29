@@ -1,0 +1,469 @@
+{
+  "scope": "Men, five Primer competitions, training 2015\u20132025; evaluating IPL 2026.",
+  "trainingBalls": 922423,
+  "curve": {
+    "F": [
+      1.0,
+      0.7380921066989542,
+      0.5345423148481523,
+      0.0
+    ],
+    "beta": [
+      78.03797118365418,
+      78.03797126547165,
+      78.03797137731223,
+      83.52843981338209
+    ],
+    "R0": 200.18913717782027,
+    "mean": 157.17410495340854,
+    "weighted_state_rmse": 1.1155816654500035,
+    "converged": true
+  },
+  "players": [
+    {
+      "name": "Vaibhav Sooryavanshi",
+      "role": "Batting",
+      "balls": 313,
+      "impact": 249.2467,
+      "raa100": 92.171,
+      "waa100": 0.1851,
+      "refImpact": 232.31,
+      "refRAA100": 78.93,
+      "refWAA100": -0.61
+    },
+    {
+      "name": "Rajat Patidar",
+      "role": "Batting",
+      "balls": 229,
+      "impact": 78.5535,
+      "raa100": 50.614,
+      "waa100": 0.9814,
+      "refImpact": 111.67,
+      "refRAA100": 43.08,
+      "refWAA100": 0.66
+    },
+    {
+      "name": "Josh Inglis",
+      "role": "Batting",
+      "balls": 143,
+      "impact": 78.6698,
+      "raa100": 47.0407,
+      "waa100": 1.1352,
+      "refImpact": 72.49,
+      "refRAA100": 33.37,
+      "refWAA100": 0.44
+    },
+    {
+      "name": "Virat Kohli",
+      "role": "Batting",
+      "balls": 405,
+      "impact": 133.1758,
+      "raa100": 29.781,
+      "waa100": 2.3734,
+      "refImpact": 71.15,
+      "refRAA100": 16.91,
+      "refWAA100": 1.75
+    },
+    {
+      "name": "Ishan Kishan",
+      "role": "Batting",
+      "balls": 330,
+      "impact": 95.7618,
+      "raa100": 40.8771,
+      "waa100": 0.5107,
+      "refImpact": 68.79,
+      "refRAA100": 24.86,
+      "refWAA100": 0.29
+    },
+    {
+      "name": "KL Rahul",
+      "role": "Batting",
+      "balls": 340,
+      "impact": 75.2151,
+      "raa100": 27.7253,
+      "waa100": 1.6798,
+      "refImpact": 65.52,
+      "refRAA100": 22.06,
+      "refWAA100": 1.48
+    },
+    {
+      "name": "Mitchell Marsh",
+      "role": "Batting",
+      "balls": 289,
+      "impact": 43.116,
+      "raa100": 19.6317,
+      "waa100": 0.7894,
+      "refImpact": 65.15,
+      "refRAA100": 13.36,
+      "refWAA100": 1.25
+    },
+    {
+      "name": "Abhishek Sharma",
+      "role": "Batting",
+      "balls": 275,
+      "impact": 111.0169,
+      "raa100": 64.269,
+      "waa100": -0.1888,
+      "refImpact": 59.27,
+      "refRAA100": 37.85,
+      "refWAA100": -0.68
+    },
+    {
+      "name": "Finn Allen",
+      "role": "Batting",
+      "balls": 156,
+      "impact": 74.1333,
+      "raa100": 87.843,
+      "waa100": -1.1706,
+      "refImpact": 50.43,
+      "refRAA100": 71.81,
+      "refWAA100": -2.09
+    },
+    {
+      "name": "Shubman Gill",
+      "role": "Batting",
+      "balls": 449,
+      "impact": 79.8356,
+      "raa100": 16.9636,
+      "waa100": 1.8858,
+      "refImpact": 49.64,
+      "refRAA100": 8.14,
+      "refWAA100": 1.85
+    },
+    {
+      "name": "Devdutt Padikkal",
+      "role": "Batting",
+      "balls": 250,
+      "impact": 50.5934,
+      "raa100": 39.9138,
+      "waa100": -0.4001,
+      "refImpact": 49.45,
+      "refRAA100": 22.84,
+      "refWAA100": -0.78
+    },
+    {
+      "name": "Donovan Ferreira",
+      "role": "Batting",
+      "balls": 177,
+      "impact": 40.3453,
+      "raa100": 31.5046,
+      "waa100": 2.2234,
+      "refImpact": 42.37,
+      "refRAA100": 17.63,
+      "refWAA100": 0.77
+    },
+    {
+      "name": "Prabhsimran Singh",
+      "role": "Batting",
+      "balls": 302,
+      "impact": 80.917,
+      "raa100": 27.1715,
+      "waa100": 1.1112,
+      "refImpact": 37.8,
+      "refRAA100": 11.18,
+      "refWAA100": 0.6
+    },
+    {
+      "name": "Tim David",
+      "role": "Batting",
+      "balls": 145,
+      "impact": 13.8752,
+      "raa100": 28.6718,
+      "waa100": 1.3523,
+      "refImpact": 37.74,
+      "refRAA100": 26.83,
+      "refWAA100": 0.28
+    },
+    {
+      "name": "Shreyas Iyer",
+      "role": "Batting",
+      "balls": 295,
+      "impact": 56.148,
+      "raa100": 21.1245,
+      "waa100": 3.0203,
+      "refImpact": 35.95,
+      "refRAA100": 12.37,
+      "refWAA100": 2.42
+    },
+    {
+      "name": "Marcus Stoinis",
+      "role": "Batting",
+      "balls": 120,
+      "impact": 37.0641,
+      "raa100": 33.5889,
+      "waa100": 2.0281,
+      "refImpact": 32.53,
+      "refRAA100": 22.21,
+      "refWAA100": 1.93
+    },
+    {
+      "name": "Venkatesh Iyer",
+      "role": "Batting",
+      "balls": 112,
+      "impact": 43.9393,
+      "raa100": 42.945,
+      "waa100": 3.1704,
+      "refImpact": 30.7,
+      "refRAA100": 33.66,
+      "refWAA100": 1.92
+    },
+    {
+      "name": "Heinrich Klaasen",
+      "role": "Batting",
+      "balls": 390,
+      "impact": 55.3134,
+      "raa100": 14.1467,
+      "waa100": 2.4264,
+      "refImpact": 29.54,
+      "refRAA100": 2.71,
+      "refWAA100": 1.59
+    },
+    {
+      "name": "Cooper Connolly",
+      "role": "Batting",
+      "balls": 301,
+      "impact": 69.7664,
+      "raa100": 27.7298,
+      "waa100": 2.0316,
+      "refImpact": 25.82,
+      "refRAA100": 13.61,
+      "refWAA100": 1.46
+    },
+    {
+      "name": "Sai Sudharsan",
+      "role": "Batting",
+      "balls": 457,
+      "impact": 49.017,
+      "raa100": 11.998,
+      "waa100": 1.6417,
+      "refImpact": 22.71,
+      "refRAA100": 4.75,
+      "refWAA100": 1.28
+    },
+    {
+      "name": "Bhuvneshwar Kumar",
+      "role": "Bowling",
+      "balls": 355,
+      "impact": 196.4568,
+      "raa100": 9.2683,
+      "waa100": 1.871,
+      "refImpact": 243.05,
+      "refRAA100": 14.68,
+      "refWAA100": 1.76
+    },
+    {
+      "name": "Jofra Archer",
+      "role": "Bowling",
+      "balls": 349,
+      "impact": 115.8672,
+      "raa100": -12.5311,
+      "waa100": 1.6481,
+      "refImpact": 139.86,
+      "refRAA100": -4.14,
+      "refWAA100": 1.31
+    },
+    {
+      "name": "Jason Holder",
+      "role": "Bowling",
+      "balls": 231,
+      "impact": 118.1978,
+      "raa100": 3.8636,
+      "waa100": 1.9974,
+      "refImpact": 110.56,
+      "refRAA100": 8.11,
+      "refWAA100": 3.15
+    },
+    {
+      "name": "Kagiso Rabada",
+      "role": "Bowling",
+      "balls": 388,
+      "impact": 92.3197,
+      "raa100": -23.5942,
+      "waa100": 2.2171,
+      "refImpact": 106.95,
+      "refRAA100": -18.04,
+      "refWAA100": 3
+    },
+    {
+      "name": "Sunil Narine",
+      "role": "Bowling",
+      "balls": 306,
+      "impact": 118.7423,
+      "raa100": 29.1409,
+      "waa100": -0.3452,
+      "refImpact": 105.43,
+      "refRAA100": 35.92,
+      "refWAA100": 0
+    },
+    {
+      "name": "Prince Yadav",
+      "role": "Bowling",
+      "balls": 288,
+      "impact": 63.5584,
+      "raa100": 3.2257,
+      "waa100": -0.5765,
+      "refImpact": 94.57,
+      "refRAA100": 8.94,
+      "refWAA100": -0.29
+    },
+    {
+      "name": "Eshan Malinga",
+      "role": "Bowling",
+      "balls": 326,
+      "impact": 66.5823,
+      "raa100": -1.4893,
+      "waa100": 0.0954,
+      "refImpact": 92.72,
+      "refRAA100": 12.09,
+      "refWAA100": 0.37
+    },
+    {
+      "name": "Lungi Ngidi",
+      "role": "Bowling",
+      "balls": 248,
+      "impact": 57.3087,
+      "raa100": 16.4585,
+      "waa100": -1.2051,
+      "refImpact": 85.86,
+      "refRAA100": 25.09,
+      "refWAA100": -0.45
+    },
+    {
+      "name": "Sakib Hussain",
+      "role": "Bowling",
+      "balls": 253,
+      "impact": 44.468,
+      "raa100": 4.4556,
+      "waa100": -0.5574,
+      "refImpact": 68.11,
+      "refRAA100": 11.59,
+      "refWAA100": -0.24
+    },
+    {
+      "name": "Mohsin Khan",
+      "role": "Bowling",
+      "balls": 168,
+      "impact": 72.6626,
+      "raa100": -0.1278,
+      "waa100": 1.1398,
+      "refImpact": 65.04,
+      "refRAA100": 9.66,
+      "refWAA100": 1.79
+    },
+    {
+      "name": "Rashid Khan",
+      "role": "Bowling",
+      "balls": 341,
+      "impact": 63.3423,
+      "raa100": -14.4885,
+      "waa100": 0.233,
+      "refImpact": 59.96,
+      "refRAA100": -9.84,
+      "refWAA100": 1.37
+    },
+    {
+      "name": "Rasikh Salam",
+      "role": "Bowling",
+      "balls": 235,
+      "impact": 47.7497,
+      "raa100": 0.1193,
+      "waa100": 1.0158,
+      "refImpact": 58.26,
+      "refRAA100": 4.47,
+      "refWAA100": 1.67
+    },
+    {
+      "name": "Jamie Overton",
+      "role": "Bowling",
+      "balls": 168,
+      "impact": 58.5099,
+      "raa100": -4.4189,
+      "waa100": 1.6752,
+      "refImpact": 56.1,
+      "refRAA100": 4.31,
+      "refWAA100": 2.45
+    },
+    {
+      "name": "Arshdeep Singh",
+      "role": "Bowling",
+      "balls": 307,
+      "impact": -5.4871,
+      "raa100": -10.1966,
+      "waa100": -1.8749,
+      "refImpact": 50.33,
+      "refRAA100": -1.19,
+      "refWAA100": -1.05
+    },
+    {
+      "name": "Ravindra Jadeja",
+      "role": "Bowling",
+      "balls": 198,
+      "impact": 50.0831,
+      "raa100": -10.7421,
+      "waa100": -0.2882,
+      "refImpact": 49.29,
+      "refRAA100": -0.15,
+      "refWAA100": 0.13
+    },
+    {
+      "name": "Mohammed Siraj",
+      "role": "Bowling",
+      "balls": 372,
+      "impact": 21.4893,
+      "raa100": -16.4568,
+      "waa100": 0.0507,
+      "refImpact": 48.93,
+      "refRAA100": -9.79,
+      "refWAA100": 0.62
+    },
+    {
+      "name": "Akeal Hosein",
+      "role": "Bowling",
+      "balls": 150,
+      "impact": 51.7872,
+      "raa100": -2.4833,
+      "waa100": 0.8922,
+      "refImpact": 43.41,
+      "refRAA100": -3.09,
+      "refWAA100": 0.62
+    },
+    {
+      "name": "AM Ghazanfar",
+      "role": "Bowling",
+      "balls": 221,
+      "impact": 26.0745,
+      "raa100": -28.305,
+      "waa100": 0.6881,
+      "refImpact": 40.93,
+      "refRAA100": -14.01,
+      "refWAA100": 1.81
+    },
+    {
+      "name": "Yuzvendra Chahal",
+      "role": "Bowling",
+      "balls": 250,
+      "impact": 43.2144,
+      "raa100": -3.9779,
+      "waa100": 0.0268,
+      "refImpact": 40.38,
+      "refRAA100": 10.9,
+      "refWAA100": 0.32
+    },
+    {
+      "name": "Jasprit Bumrah",
+      "role": "Bowling",
+      "balls": 283,
+      "impact": -4.7927,
+      "raa100": 13.6565,
+      "waa100": -4.3711,
+      "refImpact": 36.71,
+      "refRAA100": 31.13,
+      "refWAA100": -3.71
+    }
+  ],
+  "mae": {
+    "impact": 21.9452,
+    "raa100": 10.1007,
+    "waa100": 0.591
+  }
+}

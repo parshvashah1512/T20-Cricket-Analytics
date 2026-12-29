@@ -1,0 +1,26 @@
+{
+  "matched": 44,
+  "unresolved": [],
+  "reference": "Himanish Ganjoo, T20 Metrics: A Primer, tables 4, 5, 7, 8",
+  "caveat": "Different data scope and training; differences are not proof of identical match coverage.",
+  "Impact": {
+    "players": 40,
+    "Old MAE": 36.8742,
+    "New MAE": 21.59
+  },
+  "RAA/100": {
+    "players": 40,
+    "Old MAE": 14.3108,
+    "New MAE": 9.0869
+  },
+  "WAA/100": {
+    "players": 40,
+    "Old MAE": 0.7254,
+    "New MAE": 0.562
+  },
+  "WPA": {
+    "players": 31,
+    "Old MAE": 0.3964,
+    "New MAE": 0.2222
+  }
+}
