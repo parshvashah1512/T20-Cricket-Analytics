@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T20 Cricket Analytics</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="mast">
+ <div class="mast-top"><a class="brand" href="#home">T20 Cricket Analytics</a><span class="edition">T20 ANALYTICS</span>
+ <form id="global-search" class="global-search"><input id="global-player" placeholder="Search player…" list="global-players" aria-label="Search player"><datalist id="global-players"></datalist></form>
+ <button id="theme" class="subtle" aria-label="Toggle light and dark theme">◐</button></div>
+ <div class="updated" id="updated">Loading database…</div>
+</header>
+<div class="competition-bar"><label for="competition">Competition</label><select id="competition" aria-label="Competition"></select><span id="load-status" role="status"></span></div>
+<nav id="nav" aria-label="Main navigation"></nav>
+<main id="app"><div class="panel">Loading T20 data…</div></main>
+<footer>Data from <a href="https://cricsheet.org/">Cricsheet</a> · <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-BY 1.0</a> · <a href="#about">Methods &amp; data</a></footer>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
